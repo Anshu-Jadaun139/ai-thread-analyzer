@@ -1,0 +1,5 @@
+Thread 1: "Check out this new phishing site: http://fake-login.example.com. Steals passwords!"
+Thread 2: "Just updated my Windows, everything smooth. Any tips for gaming?"
+Thread 3: "New CVE-2024-1234 exploit code available. MD5: a1b2c3d4e5f6... Target: corporate servers."
+Thread 4: "Sharing my daily routine and coffee recipe. Everyone should try it!"
+Thread 5: "Data dump from XYZ Corp leaked on Telegram. Contains 2M emails & hashes."
